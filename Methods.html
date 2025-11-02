@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <h2>JavaScript Array methods</h2>
+    <h2>join() and Pop()</h2>
+    <p>The join() methods joins the array element in strings</p>
+    <p>The pop() methods removes the last element from an array</p>
+    <p id="myjoin"></p>
+    <p id="myfirstpop"></p>
+    <p id="mysecondpop"></p>
+    <script>
+        var friuts = ["Banana","Orange","Apple","Mango"];
+        document.getElementById("myjoin").innerHTML = friuts.join("*");
+        document.getElementById("myfirstpop").innerHTML = friuts; friuts.pop();
+        document.getElementById("mysecondpop").innerHTML = friuts;
+    </script>
+</body>
+</html>
